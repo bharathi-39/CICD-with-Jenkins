@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "yourdockerhub/html-app"
+        DOCKER_IMAGE = "bharathi392000/html-app"
         DOCKER_CREDENTIALS_ID = "dockerhub-creds"
     }
 
@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/yourrepo/html-app.git'
+                url: 'https://github.com/bharathi-39/CICD-with-Jenkins.git'
             }
         }
 
